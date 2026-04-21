@@ -1,0 +1,69 @@
+#include <iostream>
+
+int main() {
+  
+//Little Mac has to enter his earth weight.
+double earth_weight = 0;
+int planet_fight = 0;
+double relative_weight = 0;
+
+
+
+std::cout<< "Please enter your weight in the earth: ";
+std::cin>> earth_weight; 
+std::cout<< "\nThank you, now please provide which planet are you planning on fighting: ";
+std::cin>> planet_fight;
+
+switch (planet_fight) {
+  
+  case 1 :{
+    relative_weight = earth_weight * 0.38;
+    std::cout<< "\nYour weight on the planet Mercury it would be: ";
+    std::cout<< relative_weight << "\n";
+    break;
+  }
+  case 2 : {
+    relative_weight = earth_weight * 0.91;
+    std::cout<< "\nYour weight on the planet Venus it would be: ";
+    std::cout<< relative_weight << "\n";
+    break;
+  }
+  case 3 :{
+    relative_weight = earth_weight * 0.38;
+    std::cout<< "\nYour weight on the planet Mars it would be: ";
+    std::cout<< relative_weight << "\n";
+    break;
+  }
+  case 4 :{
+    relative_weight = earth_weight * 2.34;
+    std::cout<< "\nYour weight on the planet Jupiter it would be: ";
+    std::cout<< relative_weight << "\n";
+    break;
+  }
+  case 5 :{
+    relative_weight = earth_weight * 1.06;
+    std::cout<< "\nYour weight on the planet Saturn it would be: ";
+    std::cout<< relative_weight << "\n";
+    break;
+  }
+  case 6 :{
+    relative_weight = earth_weight * 0.92;
+    std::cout<< "\nYour weight on the planet Uranus it would be: "; 
+    std::cout<< relative_weight << "\n";
+    break;
+  }
+  case 7 :{
+    relative_weight = earth_weight * 1.19;
+    std::cout<< "\nYour weight on the planet Neptune it would be: ";
+    std::cout<< relative_weight << "\n";
+    break;
+  }
+  default :{
+    std::cout<< "\nInvalid data. Please select a number from 1 to 7.\n";
+    break;
+  }
+
+  }
+
+  return 0;
+}
